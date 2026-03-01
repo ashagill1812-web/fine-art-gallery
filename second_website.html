@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Noto+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1754cf",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                        "surface-dark": "#1a2233",
+                        "border-dark": "#243047",
+                    },
+                    fontFamily: {
+                        "display": ["Noto Serif", "serif"],
+                        "sans": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Noto Sans', sans-serif;
+        }
+        .font-display {
+            font-family: 'Noto Serif', serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 transition-colors duration-300">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-dark px-6 md:px-20 py-4 bg-background-light dark:bg-background-dark/95 sticky top-0 z-50 backdrop-blur-md">
+<div class="flex items-center gap-10">
+<div class="flex items-center gap-3 text-primary">
+<div class="size-6">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 4H30.6666V17.3334H17.3334V30.6666H4V44H44V4Z"></path>
+</svg>
+</div>
+<h2 class="text-slate-900 dark:text-white text-xl font-display font-bold leading-tight tracking-tight">Lumina Gallery</h2>
+</div>
+<nav class="hidden lg:flex items-center gap-8">
+<a class="text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="#">Home</a>
+<a class="text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="#">Gallery</a>
+<a class="text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="#">Exhibitions</a>
+<a class="text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="#">Artists</a>
+<a class="text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors" href="#">Visit</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end gap-6 items-center">
+<label class="hidden md:flex flex-col min-w-40 h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full overflow-hidden">
+<div class="text-slate-400 flex bg-slate-200 dark:bg-border-dark items-center justify-center pl-4">
+<span class="material-symbols-outlined text-xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 border-none bg-slate-200 dark:bg-border-dark text-slate-900 dark:text-white focus:ring-0 placeholder:text-slate-500 dark:placeholder:text-slate-400 px-4 pl-2 text-sm font-normal" placeholder="Search the archives" value=""/>
+</div>
+</label>
+<button class="flex min-w-[100px] cursor-pointer items-center justify-center rounded-lg h-10 px-5 bg-primary text-white text-sm font-bold transition-transform active:scale-95">
+<span>Tickets</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary/20" data-alt="Portrait of a museum member profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCAYITG4o7vp-FZLQ1VLaymcJvtmSYRcTD5_L33w0wJDRY5r4iZamR6nO2sK6KgCWUL_YVIM4kdAMk0RM7fPEr5h_Ehd66P_8mcMVN0x3DtjE9nwuZuR2nsVQjkNsKMqayS35IdEVUI35T13IgFzrXO-Qpt_kLYL804RU1F5xdDScwiS50si0_wxhya4jEXwSPvSCJyYhNWYTvMYN4YanHFScB7700fJcS8uirbMwFhgPFfT0-JHLeYupXLg4Nd0RrXsW8YaYELKFUc");'></div>
+</div>
+</header>
+<main class="flex-1">
+<section class="@container">
+<div class="p-0 @[480px]:p-6">
+<div class="relative flex min-h-[600px] flex-col gap-8 bg-cover bg-center bg-no-repeat @[480px]:rounded-xl items-center justify-center p-8 text-center" data-alt="Dramatic classical Renaissance oil painting of a landscape with golden light" style='background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAfV-NKeS8ztaummSEoAH1iBP3QcSVkbljDMrFmEr9gmRoS-CFUjTijVRCE4_8mqMuh1sZP2J2MCfRGMY8khRV8I63qUZ75tHdSNdgW3ocmE4-GZSFfF8VCiiKC7Mfbe84BzJ3wXyYRkxz6kUUea7TaVrKu499q97fKjD7nV2wIiIrmZE7Gy9lbtMqJRbw7Inl9_p8dtDivUeX_FABiCbJBBWHdmS64yifigQ_dDEiKBfAhgkzS_cbFpDD2roVlzlbTpzqimcRWNM8e");'>
+<div class="flex flex-col gap-4 max-w-3xl">
+<span class="text-primary font-bold tracking-[0.2em] uppercase text-xs @[480px]:text-sm">Exclusive Exhibition</span>
+<h1 class="text-white text-5xl font-display font-bold leading-tight @[480px]:text-7xl">
+                                    The Renaissance <br/>Reimagined
+                                </h1>
+<p class="text-slate-200 text-base font-normal leading-relaxed @[480px]:text-xl max-w-2xl mx-auto">
+                                    Experience the profound beauty and timeless mastery of classical oil paintings in our latest curated collection. A journey through the golden age of human expression.
+                                </p>
+</div>
+<div class="flex flex-wrap gap-4 justify-center">
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-primary text-white text-base font-bold transition-all hover:bg-primary/90">
+                                    Explore Collection
+                                </button>
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-white/10 backdrop-blur-sm border border-white/20 text-white text-base font-bold transition-all hover:bg-white/20">
+                                    Watch Trailer
+                                </button>
+</div>
+<div class="absolute bottom-8 flex gap-2">
+<div class="w-12 h-1 bg-primary rounded-full"></div>
+<div class="w-12 h-1 bg-white/30 rounded-full"></div>
+<div class="w-12 h-1 bg-white/30 rounded-full"></div>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-[1400px] mx-auto px-6 md:px-10 py-16">
+<div class="flex justify-between items-end mb-10">
+<div>
+<h2 class="text-primary font-bold tracking-widest uppercase text-xs mb-2">Curated Selection</h2>
+<h3 class="text-slate-900 dark:text-white text-3xl font-display font-bold">Current Highlights</h3>
+</div>
+<a class="text-primary font-bold text-sm flex items-center gap-1 hover:underline" href="#">
+                            View All <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group flex flex-col gap-4">
+<div class="relative overflow-hidden rounded-xl aspect-[3/4]">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-700 group-hover:scale-110" data-alt="Intricate classical portrait painting with velvet textures" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBsUG7YlXSlgBd9vpOpWdi_WZ5O-mpdD90C_BBsjdR77Wv7g1P0fq53KyIFr1yzhzt6FxQPpMbxG1K555IZTuh-8j0pp9Zr-kgNs8-J3IzcB6YIry_QZyWm8KqPccNOLowu2uTzgKO3LCBx0GF9Jv8A3FVuMlgcN5DSBgZk5EjjZ7ROXVOM7Zk_x0G2ScKS1iQHDO5WqHYLW_qNuTXi6VlYaIEMa9D7e5g6y_8Y2EpMuMaxy546xYUZ9Pyl7prao0MIrerDOWV9vewp");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<button class="w-full py-3 bg-white text-slate-900 font-bold rounded-lg text-sm">Quick View</button>
+</div>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-lg font-display font-bold">The Velvet Drape</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm italic font-display">By Caravaggio, 1595</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4">
+<div class="relative overflow-hidden rounded-xl aspect-[3/4]">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-700 group-hover:scale-110" data-alt="Impressionist landscape painting with morning mist colors" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDYWa0guEx66ITqF0Kgv2mkzCno1FSDXcsZ8KkVpKZO1DNY4oJux7oylKRFyfXGFm8SjFSqSJ6DYAcBJrNGN76hEhcij5vtyJK5G819CvV7Fm_7GTzbht8z4WvajrX_wzXwYtR3qMGUjjOq7ih3vorXHd-xL6zbPkya035CCUh_Emiyuexk-m6WXNANYEYYigbzEpCWWBF_2omcUYyqmPhZzGF-M0Ch9PD3uPQiI0y-ACSBscH0GegMww1OkB_NAp5BqkY8R-79RRnT");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<button class="w-full py-3 bg-white text-slate-900 font-bold rounded-lg text-sm">Quick View</button>
+</div>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-lg font-display font-bold">Morning Mist</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm italic font-display">By Claude Monet, 1872</p>
+</div>
+</div>
+<div class="group flex flex-col gap-4">
+<div class="relative overflow-hidden rounded-xl aspect-[3/4]">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover transition-transform duration-700 group-hover:scale-110" data-alt="Neoclassical marble sculpture with elegant lighting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBB4LiZOfC6qgfDG70B1mJ99Qigs0cmlhfF39Vkn3wjg0SGEuSWkEQ5MKyBzbjR6pL9wBm1wYkfFOWmvMi4VRjnZb45U9kOqiBa8KjN3pn5jjxlgVCb2r8gUt-Vr_F71KntIHVIVAXT196Rzxdjrs4A5CZ2EOlqahpmsM7pLIy0zJBWM1EieGo3lZt7iU3b7i3lsXg81S7k3v9AcEEJZDPUWbuSTYQGvIcXDhkQHShfTV5urEj9tnaoOCiZF6igHirfcnr66-aglJpj");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<button class="w-full py-3 bg-white text-slate-900 font-bold rounded-lg text-sm">Quick View</button>
+</div>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-lg font-display font-bold">Apollo's Grace</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm italic font-display">By Antonio Canova, 1812</p>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-slate-100 dark:bg-surface-dark py-20">
+<div class="max-w-[1400px] mx-auto px-6 md:px-10">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-12 gap-6">
+<div>
+<h3 class="text-slate-900 dark:text-white text-3xl font-display font-bold mb-2">Today at the Museum</h3>
+<p class="text-slate-500 dark:text-slate-400">Wednesday, October 24th, 2023</p>
+</div>
+<div class="flex gap-4">
+<div class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-border-dark rounded-lg shadow-sm border border-slate-200 dark:border-border-dark/50">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<span class="text-sm font-medium">Open 9:00 AM — 8:00 PM</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="flex gap-6 bg-white dark:bg-background-dark p-6 rounded-xl border border-slate-200 dark:border-border-dark/50 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex-shrink-0 w-32 h-32 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-4xl">theater_comedy</span>
+</div>
+<div class="flex flex-col justify-center">
+<span class="text-primary font-bold text-xs uppercase tracking-tighter mb-1">Guided Tour • 11:30 AM</span>
+<h4 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-2">The Hidden Symbology</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Discover the secret meanings behind the world's most famous masterpieces with Dr. Elias Thorne.</p>
+</div>
+</div>
+<div class="flex gap-6 bg-white dark:bg-background-dark p-6 rounded-xl border border-slate-200 dark:border-border-dark/50 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex-shrink-0 w-32 h-32 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-4xl">palette</span>
+</div>
+<div class="flex flex-col justify-center">
+<span class="text-primary font-bold text-xs uppercase tracking-tighter mb-1">Workshop • 2:00 PM</span>
+<h4 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-2">Oil Painting Basics</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm">A hands-on introductory course on classical glazing techniques used by the masters.</p>
+</div>
+</div>
+<div class="flex gap-6 bg-white dark:bg-background-dark p-6 rounded-xl border border-slate-200 dark:border-border-dark/50 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex-shrink-0 w-32 h-32 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-4xl">music_note</span>
+</div>
+<div class="flex flex-col justify-center">
+<span class="text-primary font-bold text-xs uppercase tracking-tighter mb-1">Event • 6:30 PM</span>
+<h4 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-2">Cello in the Court</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Evening performance featuring baroque compositions amidst the sculpture garden.</p>
+</div>
+</div>
+<div class="flex gap-6 bg-white dark:bg-background-dark p-6 rounded-xl border border-slate-200 dark:border-border-dark/50 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex-shrink-0 w-32 h-32 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-4xl">history_edu</span>
+</div>
+<div class="flex flex-col justify-center">
+<span class="text-primary font-bold text-xs uppercase tracking-tighter mb-1">Talk • 4:00 PM</span>
+<h4 class="text-slate-900 dark:text-white text-xl font-display font-bold mb-2">Restoring the Past</h4>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Chief conservator Sarah Lane discusses the delicate process of restoring 17th-century canvases.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-background-light dark:bg-background-dark border-t border-border-dark pt-16 pb-8">
+<div class="max-w-[1400px] mx-auto px-6 md:px-10">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+<div class="flex flex-col gap-6">
+<div class="flex items-center gap-3 text-primary">
+<div class="size-6">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 4H30.6666V17.3334H17.3334V30.6666H4V44H44V4Z"></path>
+</svg>
+</div>
+<h2 class="text-slate-900 dark:text-white text-xl font-display font-bold tracking-tight">Lumina Gallery</h2>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                                Dedicated to the preservation and celebration of fine arts from across the centuries. Located in the heart of the cultural district.
+                            </p>
+<div class="flex gap-4">
+<a class="p-2 bg-slate-200 dark:bg-border-dark rounded-full text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">public</span>
+</a>
+<a class="p-2 bg-slate-200 dark:bg-border-dark rounded-full text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">share</span>
+</a>
+<a class="p-2 bg-slate-200 dark:bg-border-dark rounded-full text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">camera</span>
+</a>
+</div>
+</div>
+<div>
+<h5 class="text-slate-900 dark:text-white font-bold mb-6">Quick Links</h5>
+<ul class="flex flex-col gap-3">
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-primary" href="#">Current Exhibitions</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-primary" href="#">Permanent Collection</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-primary" href="#">Membership Program</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-primary" href="#">Educational Resources</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-primary" href="#">Gift Shop</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-slate-900 dark:text-white font-bold mb-6">Visit Us</h5>
+<ul class="flex flex-col gap-3 text-slate-500 dark:text-slate-400 text-sm">
+<li class="flex gap-2"><span class="material-symbols-outlined text-primary text-sm">location_on</span> 1200 Art Avenue, Museum District</li>
+<li class="flex gap-2"><span class="material-symbols-outlined text-primary text-sm">phone</span> +1 (555) 0123-4567</li>
+<li class="flex gap-2"><span class="material-symbols-outlined text-primary text-sm">mail</span> hello@luminagallery.org</li>
+</ul>
+</div>
+<div>
+<h5 class="text-slate-900 dark:text-white font-bold mb-6">Newsletter</h5>
+<p class="text-slate-500 dark:text-slate-400 text-sm mb-4">Subscribe for event invites and exhibition previews.</p>
+<form class="flex flex-col gap-3">
+<input class="w-full bg-slate-200 dark:bg-border-dark border-none rounded-lg px-4 py-2 text-sm focus:ring-1 focus:ring-primary" placeholder="Your email address" type="email"/>
+<button class="w-full bg-primary text-white py-2 rounded-lg text-sm font-bold" type="submit">Subscribe</button>
+</form>
+</div>
+</div>
+<div class="border-t border-slate-200 dark:border-border-dark pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-400">
+<p>© 2023 Lumina Gallery &amp; Museum of Fine Arts. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="hover:text-primary" href="#">Privacy Policy</a>
+<a class="hover:text-primary" href="#">Terms of Service</a>
+<a class="hover:text-primary" href="#">Accessibility</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>
